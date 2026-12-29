@@ -1,5 +1,7 @@
 {
   "name": "bagley-ai",
+  "description": "BAGLEY 3D Neural Core AI Assistant for Windows 10/11 & Android",
+  "author": "graphicdeser2024-bit",
   "private": true,
   "version": "1.0.0",
   "type": "module",
@@ -9,7 +11,7 @@
     "live-server": "node server/index.mjs",
     "electron:start": "npm run build && electron .",
     "build": "tsc -b && vite build",
-    "build:win": "npm run build && electron-builder --win",
+    "build:win": "npm run build && electron-builder --win --publish never",
     "lint": "oxlint",
     "preview": "vite preview"
   },
